@@ -1,61 +1,50 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Nurhasan&desc=Software%20Developer%20%7C%20AI%20Enthusiast&fontSize=50&fontAlignY=35&descAlignY=55&animation=fadeIn&fontColor=ffffff"
-    width="90%"
-    alt="Header"
-  />
+  <h1>Nurhasan</h1>
+  <p>Software Developer · AI Enthusiast</p>
 </div>
 
+<br />
+
 <div align="center">
-  <!-- Snake Animation (Besar) -->
-    <img
-      src="https://raw.githubusercontent.com/Nurhasan12/Nurhasan12/output/snake.svg"
-      alt="Snake animation"
-      width="100%"
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Nurhasan12&show_icons=true&rank_icon=github&bg_color=0D1117&border_color=30363D&border_radius=8&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&ring_color=58A6FF"
     />
-<div align="center">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurhasan12&langs_count=6&layout=compact&theme=react&border_radius=10&bg_color=20,0F2027,203A43,2C5364&hide_border=true" width="30%" alt="Top Languages"/>
-  <a href="https://github.com/Nurhasan12">
-        <img
-          width="49%"
-          src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nurhasan12&theme=dracula"
-          alt="GitHub Profile Summary"
-        />
-      </a>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nurhasan12&custom_title=Nurhasan's%20Contribution%20Graph&bg_color=0D1117&color=B57EDC&line=9370DB&point=6A5ACD&hide_border=true" width="98%" alt="Activity Graph"/>
-</div>
-    <div style="flex: 1 1 250px; max-width: 250px">
-      
-  <!-- Garis Pemisah -->
-  <div style="margin-top: 20px">
-    <img
-      src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"
-      width="80%"
-      alt="line"
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Nurhasan12&show_icons=true&rank_icon=github&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=1F2328&text_color=656D76&icon_color=0969DA&ring_color=0969DA"
     />
-  </div>
+    <img
+      height="165"
+      alt="GitHub Stats"
+      src="https://github-readme-stats.vercel.app/api?username=Nurhasan12&show_icons=true&rank_icon=github&bg_color=0D1117&border_color=30363D&border_radius=8&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&ring_color=58A6FF"
+    />
+  </picture>
+  &nbsp;
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurhasan12&langs_count=6&layout=compact&bg_color=0D1117&border_color=30363D&border_radius=8&title_color=E6EDF3&text_color=8B949E"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurhasan12&langs_count=6&layout=compact&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=1F2328&text_color=656D76"
+    />
+    <img
+      height="165"
+      alt="Top Languages"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurhasan12&langs_count=6&layout=compact&bg_color=0D1117&border_color=30363D&border_radius=8&title_color=E6EDF3&text_color=8B949E"
+    />
+  </picture>
 </div>
 
-##
-<img
-  src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png"
-  alt="Sparkles"
-  width="25"
-  height="25"
-/>
-Quote of the Day
-<div align="center">
-  <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"
-    alt="Quote"
-  />
-</div>
+<br />
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=150&section=footer&animation=fadeIn"
+    src="https://raw.githubusercontent.com/Nurhasan12/Nurhasan12/output/snake.svg"
     width="100%"
-    alt="Footer"
+    alt="Contribution Snake"
   />
 </div>
